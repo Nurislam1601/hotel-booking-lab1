@@ -1,0 +1,241 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "hotelName": "Горный воздух",
+      "roomType": "Стандарт",
+      "price": 3500,
+      "rating": 8.7,
+      "hasBreakfast": true,
+      "busyDates": [
+        "2026-11-25",
+        "2026-11-26"
+      ]
+    },
+    {
+      "id": "2",
+      "hotelName": "Горный воздух",
+      "roomType": "Комфорт",
+      "price": 5200,
+      "rating": 9,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "3",
+      "hotelName": "Горный воздух",
+      "roomType": "Люкс",
+      "price": 9800,
+      "rating": 9.5,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "4",
+      "hotelName": "Альпийская сказка",
+      "roomType": "Стандарт",
+      "price": 4000,
+      "rating": 8.5,
+      "hasBreakfast": false,
+      "busyDates": []
+    },
+    {
+      "id": "5",
+      "hotelName": "Альпийская сказка",
+      "roomType": "Полулюкс",
+      "price": 7000,
+      "rating": 9.2,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "6",
+      "hotelName": "Снежная вершина",
+      "roomType": "Эконом",
+      "price": 2500,
+      "rating": 7.8,
+      "hasBreakfast": false,
+      "busyDates": []
+    },
+    {
+      "id": "7",
+      "hotelName": "Снежная вершина",
+      "roomType": "Стандарт",
+      "price": 3800,
+      "rating": 8.2,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "8",
+      "hotelName": "Пик Отель",
+      "roomType": "Бизнес",
+      "price": 8500,
+      "rating": 9.1,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "9",
+      "hotelName": "Пик Отель",
+      "roomType": "Люкс",
+      "price": 12000,
+      "rating": 9.8,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "10",
+      "hotelName": "Лесная гавань",
+      "roomType": "Стандарт",
+      "price": 3000,
+      "rating": 8,
+      "hasBreakfast": false,
+      "busyDates": []
+    },
+    {
+      "id": "11",
+      "hotelName": "Лесная гавань",
+      "roomType": "Семейный",
+      "price": 6000,
+      "rating": 8.9,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "12",
+      "hotelName": "Озерный край",
+      "roomType": "Стандарт",
+      "price": 3200,
+      "rating": 8.4,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "13",
+      "hotelName": "Озерный край",
+      "roomType": "Люкс",
+      "price": 10500,
+      "rating": 9.4,
+      "hasBreakfast": true,
+      "busyDates": []
+    },
+    {
+      "id": "14",
+      "hotelName": "Тихий уголок",
+      "roomType": "Эконом",
+      "price": 2000,
+      "rating": 7.5,
+      "hasBreakfast": false,
+      "busyDates": []
+    },
+    {
+      "id": "15",
+      "hotelName": "Тихий уголок",
+      "roomType": "Комфорт",
+      "price": 4500,
+      "rating": 9.3,
+      "hasBreakfast": true,
+      "busyDates": []
+    }
+  ],
+  "bookings": [
+    {
+      "roomId": "13",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "zdTRMzVblPA"
+    },
+    {
+      "roomId": "2",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "F8PNNZeWLNg"
+    },
+    {
+      "roomId": "13",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "FlsQUvQYmuo"
+    },
+    {
+      "roomId": "13",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "5-f9Ijs55as"
+    },
+    {
+      "roomId": "13",
+      "checkIn": "2026-11-22",
+      "checkOut": "2026-12-31",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "dKabB-j2uF8"
+    },
+    {
+      "roomId": "1",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "hxDzdR8sDdk"
+    },
+    {
+      "roomId": "2",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "gRzGPpMO0qw"
+    },
+    {
+      "roomId": "4",
+      "checkIn": "2026-11-26",
+      "checkOut": "2026-11-30",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "WWdqS7bOcw8"
+    },
+    {
+      "roomId": "1",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "XVBjcN8Tmv4"
+    },
+    {
+      "roomId": "14",
+      "checkIn": "2026-11-22",
+      "checkOut": "2026-11-29",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "61FnZhEehQg"
+    },
+    {
+      "roomId": "3",
+      "checkIn": "Не указана",
+      "checkOut": "Не указана",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "KmNoB2PnRP8"
+    },
+    {
+      "roomId": "15",
+      "checkIn": "2026-11-05",
+      "checkOut": "2026-11-28",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "OkaTj6JMDzc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

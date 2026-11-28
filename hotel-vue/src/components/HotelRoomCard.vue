@@ -1,5 +1,5 @@
 <template>
-  <article class="card" :data-id="id">
+  <article class="card">
     <div class="card__image-wrapper">
       <img class="card__image" src="/images/lux.jpg" :alt="roomType" />
       <RatingBadge :rating="rating" />
@@ -8,7 +8,13 @@
       <h3 class="card__title">{{ hotelName }} — {{ roomType }}</h3>
       <p class="card__text">{{ hasBreakfast ? 'Завтрак включён' : 'Без завтрака' }}</p>
       <p class="card__price">{{ pricePerNight }} ₽ / ночь</p>
-      <BaseButton type="primary">Забронировать</BaseButton>
+      
+      <div class="card__actions">
+        <BaseButton type="primary" @click="$emit('book-room')">Забронировать</BaseButton>
+        <button class="card__fav-btn" @click="$emit('toggle-favorite')" style="margin-top: 10px; background: none; border: none; color: #2a6f97; cursor: pointer; text-decoration: underline;">
+          ☆ В избранное
+        </button>
+      </div>
     </div>
   </article>
 </template>
@@ -23,7 +29,8 @@ defineProps({
   roomType: { type: String, required: true },
   pricePerNight: { type: Number, required: true },
   rating: { type: Number, required: true },
-  hasBreakfast: { type: Boolean, default: false },
-  isAvailable: { type: Boolean, default: true }
+  hasBreakfast: { type: Boolean, default: false }
 });
+
+defineEmits(['book-room', 'toggle-favorite']);
 </script>

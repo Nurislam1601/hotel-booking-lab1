@@ -9,7 +9,8 @@
       :pricePerNight="room.price"
       :rating="room.rating"
       :hasBreakfast="room.hasBreakfast"
-      :isAvailable="true"
+      @book-room="$emit('book-room', room)"
+      @toggle-favorite="$emit('toggle-favorite', room)"
     />
   </section>
 </template>
@@ -18,9 +19,8 @@
 import HotelRoomCard from './HotelRoomCard.vue';
 
 defineProps({
-  items: {
-    type: Array,
-    required: true
-  }
+  items: { type: Array, required: true }
 });
+
+defineEmits(['book-room', 'toggle-favorite']);
 </script>

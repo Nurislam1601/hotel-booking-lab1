@@ -235,6 +235,14 @@
       "guests": 2,
       "status": "Ожидает подтверждения",
       "id": "OkaTj6JMDzc"
+    },
+    {
+      "roomId": "5",
+      "checkIn": "2026-11-05",
+      "checkOut": "2026-11-28",
+      "guests": 2,
+      "status": "Ожидает подтверждения",
+      "id": "uo2n-qBIkZI"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
